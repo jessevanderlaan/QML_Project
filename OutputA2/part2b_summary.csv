@@ -1,0 +1,9 @@
+Windows,Alpha,z,R_alpha,Status,Distance,Vehicles_used,Time_s,Gap_pct
+with time windows,0.5,0.0,119.28,OPTIMAL,212.53,2.0,0.09,0.0
+with time windows,0.75,0.674,107.63,OPTIMAL,212.53,2.0,0.06,0.0
+with time windows,0.9,1.282,97.14,OPTIMAL,246.41,3.0,0.1,0.0
+with time windows,0.99,2.326,79.09,INFEASIBLE,,,,
+without time windows,0.5,0.0,119.28,OPTIMAL,190.8,2.0,3.93,0.0
+without time windows,0.75,0.674,107.63,OPTIMAL,195.03,2.0,3.5,0.0
+without time windows,0.9,1.282,97.14,OPTIMAL,227.34,3.0,8.51,0.0
+without time windows,0.99,2.326,79.09,INFEASIBLE,,,,
