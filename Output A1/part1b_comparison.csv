@@ -1,0 +1,3 @@
+Scenario,Status,Total distance,Vehicles used,Shortest route,Longest route,Min. remaining range,Max. remaining range,Average range used (%),Total unused range,Total service time,Total waiting time,Total route duration,Longest route duration,Computational time (s),B&B nodes,MIP gap (%)
+without time windows,Optimal,190.801,2,75.871,114.93,4.354,43.412,79.978,47.766,900,0.0,1090.801,744.93,2.436,17884,0.0
+with time windows,Optimal,212.529,2,105.623,106.906,12.377,13.661,89.086,26.038,900,1284.705,2397.234,1313.827,0.037,1,0.0
