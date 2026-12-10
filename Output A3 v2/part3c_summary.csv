@@ -1,0 +1,4 @@
+Windows,Penalty,Status,Distance,Vehicles_used,Total_recharges,Expected_recharges,Expected_penalty,Objective,Time_s,Gap_pct
+with time windows,1,OPTIMAL,331.51,3,11,0.9167,0.92,332.43,1.46,0.0
+with time windows,75,OPTIMAL,358.71,4,5,0.4167,31.25,389.96,79.55,0.0
+with time windows,200,OPTIMAL,397.21,5,0,0.0,0.0,397.21,28.34,0.0
